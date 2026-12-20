@@ -1,0 +1,13 @@
+.claude/
+
+# macOS
+.DS_Store
+
+# Xcode per-user state and build output
+xcuserdata/
+DerivedData/
+build/
+*.xcresult
+
+# Personal connection backups (account IDs, bucket names)
+Backups/
